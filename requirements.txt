@@ -1,0 +1,17 @@
+langchain>=1.2.0
+langchain-core>=1.2.0
+langchain-openai>=1.1.0
+langchain-community>=0.4
+langchain-classic>=1.0
+langgraph-checkpoint-sqlite>=3.0.0
+faiss-cpu
+rank_bm25
+sentence-transformers
+ddgs>=7.0
+lxml-html-clean>=0.4.4
+trafilatura>=2.0.0
+pypdf
+pydantic>=2.12.0
+pydantic-settings>=2.13.0
+deepeval==3.9.5
+ragas==0.4.3
